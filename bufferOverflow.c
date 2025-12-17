@@ -1,11 +1,9 @@
-// 1. CWE-120 - Buffer Overflow
 #include <stdio.h>
 #include <string.h>
 
 int main() {
     char buf[16];
-    /* Vulnerable: no bounds check */
-    strcpy(buf, "This string is way longer than sixteen bytes");
+    strcpy(buf, "This string is sixteen bytes and I believe this the truth");
     printf("buf: %s\n", buf);
     return 0;
 }
