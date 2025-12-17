@@ -1,5 +1,4 @@
 // 1. CWE-120 - Buffer Overflow
-//code example
 #include <stdio.h>
 #include <string.h>
 
